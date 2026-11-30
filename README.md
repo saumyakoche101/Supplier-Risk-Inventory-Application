@@ -39,5 +39,3 @@ If PowerShell blocks activation, use Command Prompt terminal and run:
 ## Database
 `procureiq.db` is created automatically. Delete it while the app is stopped to reset demo data.
 
-## Notes
-The original problem-statement image was unavailable during preparation, so this ZIP is based on the project title and requirements discussed in chat; it cannot be certified as an exact match to every line of the original statement. The risk formula is an illustrative student-project metric. This demo does not yet include authentication, user roles, supplier document uploads, email/SMS notifications or enterprise audit logging.
